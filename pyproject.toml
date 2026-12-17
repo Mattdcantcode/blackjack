@@ -1,0 +1,10 @@
+[project]
+name = "blackjack"
+version = "0.1.0"
+description = "Blackjack simulator, card counting and card recognition"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra"

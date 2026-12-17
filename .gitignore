@@ -1,0 +1,29 @@
+# Virtual environment (rebuild it from requirements.txt)
+.venv/
+
+# Python bytecode caches
+__pycache__/
+*.py[cod]
+
+# Tool caches
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Packaging build output
+*.egg-info/
+build/
+dist/
+
+# Editor / OS clutter
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Large simulation outputs (commit the charts, not raw data)
+data/raw/
+*.npz
+
+
+CLAUDE.md
+
