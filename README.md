@@ -5,7 +5,7 @@ basic strategy, house-edge estimation with confidence intervals, Hi-Lo card coun
 bet sizing and risk of ruin, plus a computer-vision add-on that reads cards from the
 simulator's own GUI.
 
-> Work in progress. See [PROGRESS.md](PROGRESS.md).
+> Work in progress.
 
 ## Setup
 
